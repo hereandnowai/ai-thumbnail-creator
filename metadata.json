@@ -1,0 +1,6 @@
+{
+  "name": "AI Thumbnail Creator",
+  "description": "An AI-powered application to help content creators design eye-catching thumbnails for platforms like YouTube, Instagram, and Facebook. The app uses AI to generate images and suggest design elements based on user input.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
